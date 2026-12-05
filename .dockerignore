@@ -1,0 +1,57 @@
+# Git & CI/CD
+.git
+.gitignore
+.gitattributes
+.github
+.husky
+
+# IDEs & Editors
+.idea
+.vscode
+*.swp
+*.swo
+
+# AI & Assistant Rules
+.cursor
+.cursorrules
+.windsurfrules
+CLAUDE.md
+AGENTS.md
+
+# Dependencies (installed inside container via Dockerfile)
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Frontend Build & Caches (Next.js)
+.next
+out
+build
+dist
+.turbo
+
+# Backend Build & Caches (Java / Maven)
+backend/target
+backend/.mvn/timing
+*.class
+*.jar
+*.war
+
+# Environment Variables & Secrets (CRITICAL: never bake into images)
+.env
+.env*.local
+
+# Documentation & Assets
+docs/
+README.md
+LICENSE.md
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+ARCHITECTURE.md
+
+# System Files & Logs
+*.log
+.DS_Store
+Thumbs.db
+
