@@ -91,7 +91,7 @@ export function NowPlayingPanel() {
       aria-label={isSidebarOpen ? t("nowPlayingView") : tSidebar("friendsActivity")}
       className={
         isSidebarOpen
-          ? "relative h-full w-94 shrink-0 overflow-hidden border-l border-black/6 bg-background transition-[width] duration-300 ease-in-out xl:w-104 max-lg:fixed max-lg:top-20 max-lg:right-0 max-lg:bottom-22 max-lg:z-40 max-lg:w-96 max-lg:max-w-[92vw] max-lg:border-l max-lg:border-black/8 max-lg:shadow-2xl dark:border-white/8 dark:max-lg:border-white/8"
+          ? "relative h-full w-94 shrink-0 overflow-hidden border-l border-black/6 bg-background transition-[width] duration-300 ease-in-out xl:w-104 max-lg:fixed max-lg:top-16 sm:max-lg:top-20 max-lg:right-0 max-lg:bottom-18 md:max-lg:bottom-22 max-lg:z-40 max-lg:w-96 max-lg:max-w-full max-md:w-full max-md:border-l-0 max-lg:border-l max-lg:border-black/8 max-lg:shadow-2xl dark:border-white/8 dark:max-lg:border-white/8"
           : "h-full w-0 shrink-0 overflow-hidden border-none transition-[width] duration-300 ease-in-out lg:w-20"
       }
     >
