@@ -40,7 +40,7 @@ export function HorizontalRow({
   };
 
   return (
-    <div className="group/row relative -mr-8">
+    <div className="group/row relative -mr-4 sm:-mr-6 md:-mr-8">
       {canScrollLeft && (
         <button
           type="button"
@@ -57,8 +57,8 @@ export function HorizontalRow({
         onScroll={updateScrollButtons}
         className={`grid grid-flow-col ${
           itemWidthClassName ||
-          "auto-cols-[calc((100%-5*0.875rem)/5.35)] max-xl:auto-cols-[calc((100%-4*0.875rem)/4.35)] max-lg:auto-cols-[calc((100%-3*0.875rem)/3.35)] max-md:auto-cols-[calc((100%-2*0.875rem)/2.35)] max-sm:auto-cols-[calc((100%-1*0.875rem)/1.65)]"
-        } gap-3.5 overflow-x-auto scroll-smooth pr-8 pb-1 scrollbar-none [&::-webkit-scrollbar]:hidden`}
+          "auto-cols-[calc((100%-5*0.875rem)/5.35)] max-xl:auto-cols-[calc((100%-4*0.875rem)/4.35)] max-lg:auto-cols-[calc((100%-3*0.875rem)/3.35)] max-md:auto-cols-[calc((100%-2*0.875rem)/3.15)] max-sm:auto-cols-[calc((100%-2*0.75rem)/2.45)]"
+        } gap-3 overflow-x-auto scroll-smooth pr-4 pb-1 scrollbar-none sm:gap-3.5 sm:pr-6 md:pr-8 [&::-webkit-scrollbar]:hidden`}
       >
         {children}
       </div>
