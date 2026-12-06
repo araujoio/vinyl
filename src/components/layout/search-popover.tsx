@@ -201,7 +201,7 @@ export function SearchPopover() {
 
   return (
     <div ref={containerRef} className="relative min-w-0 flex-1 max-w-110">
-      <div className="flex h-10 w-full items-center rounded-full bg-neutral-100 px-3 ring-foreground/70 transition-shadow focus-within:ring-2 sm:h-11 sm:px-4 md:w-110 dark:bg-[#242424]">
+      <div className="flex h-10 w-full items-center rounded-full bg-neutral-100 px-3 ring-foreground/70 transition-shadow focus-within:ring-2 sm:h-11 sm:w-80 sm:px-4 lg:w-110 dark:bg-[#242424]">
         <Search
           className="mr-3 h-4 w-4 shrink-0 text-neutral-500 dark:text-neutral-400"
           strokeWidth={2}
