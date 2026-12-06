@@ -1,23 +1,25 @@
 "use client";
 
 import { OverlayScrollbarsComponent } from "overlayscrollbars-react";
-import type { ElementType, ReactNode } from "react";
+import type { ReactNode } from "react";
 
-type OverlayScrollAreaProps<T extends ElementType = "div"> = {
-  element?: T;
+type OverlayScrollElement = "div" | "main" | "aside" | "nav" | "section";
+
+type OverlayScrollAreaProps = {
+  element?: OverlayScrollElement;
   className?: string;
   children: ReactNode;
   inert?: boolean;
   "aria-hidden"?: boolean;
 };
 
-export function OverlayScrollArea<T extends ElementType = "div">({
-  element,
+export function OverlayScrollArea({
+  element = "div",
   className,
   children,
   inert,
   "aria-hidden": ariaHidden,
-}: OverlayScrollAreaProps<T>) {
+}: OverlayScrollAreaProps) {
   return (
     <OverlayScrollbarsComponent
       element={element}
