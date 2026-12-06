@@ -1,0 +1,12 @@
+{
+  "not-found": {
+    "title": "Pagina non trovata",
+    "description": "Non siamo riusciti a trovare la pagina che stavi cercando.",
+    "button-action": "Home"
+  },
+  "server-error": {
+    "title": "Qualcosa è andato storto",
+    "description": "Si è verificato un errore imprevisto durante il caricamento del contenuto.",
+    "button-action": "Riprova"
+  }
+}

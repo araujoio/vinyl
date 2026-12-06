@@ -1,0 +1,32 @@
+{
+  "navigate": "Esplora",
+  "search": "Cerca",
+  "artist": "Artista",
+  "song": "Brano",
+  "follow": "Segui",
+  "following": "Seguito",
+  "addToPlaylist": "Aggiungi alla playlist",
+  "addedToLibrary": "Aggiunto alla libreria",
+  "explicit": "Contenuto esplicito",
+  "playItem": "Riproduci {name}",
+  "byOwner": "Di {owner}",
+  "featuring": "Con {name}",
+  "topResult": "Risultato principale",
+  "songs": "Brani",
+  "artists": "Artisti",
+  "albums": "Album",
+  "playlists": "Playlist",
+  "musicVideos": "Video musicali",
+  "seeAll": "Mostra tutto",
+  "filters": {
+    "all": "Tutto",
+    "songs": "Brani",
+    "playlists": "Playlist",
+    "albums": "Album",
+    "artists": "Artisti",
+    "profiles": "Profili",
+    "genres": "Generi e stati d'animo"
+  },
+  "noResultsTitle": "Nessun risultato trovato per \"{query}\"",
+  "noResultsDescription": "Assicurati di aver scritto correttamente le parole o prova con termini diversi."
+}

@@ -1,0 +1,19 @@
+{
+  "welcomeBack": "Sintonizzati sul tuo suono",
+  "emailLabel": "E-mail o nome utente",
+  "emailPlaceholder": "E-mail o nome utente",
+  "continueBtn": "Continua",
+  "orDivider": "o",
+  "googleBtn": "Accedi con Google",
+  "phoneBtn": "Accedi con un numero di telefono",
+  "noAccount": "Non hai un account?",
+  "signUp": "Iscriviti",
+  "signUpBtn": "Crea un account Vinyl",
+  "recaptchaNotice": "Questo sito è protetto da reCAPTCHA e soggetto alle Norme sulla privacy e ai Termini di servizio di Google.",
+  "privacyPolicy": "Norme sulla privacy",
+  "termsOfService": "Termini di servizio",
+  "emailErrorRequired": "Inserisci la tua email o nome utente.",
+  "emailErrorInvalid": "Inserisci un'email valida o un nome utente di almeno 3 caratteri.",
+  "authNotConfigured": "Il servizio di autenticazione non è ancora implementato nel backend.",
+  "close": "Chiudi"
+}
