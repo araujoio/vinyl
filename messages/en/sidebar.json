@@ -16,5 +16,9 @@
   "createPlaylistBtn": "Create playlist",
   "friendsActivity": "Friend activity",
   "friendsLoginHint": "Log in to see what your friends are listening to",
-  "addFriends": "Add friends"
+  "addFriends": "Add friends",
+  "mobileHome": "Home",
+  "mobileLibrary": "Your Library",
+  "mobileFriends": "Friends",
+  "mobileCreate": "Create"
 }

@@ -16,5 +16,9 @@
   "createPlaylistBtn": "Playlist erstellen",
   "friendsActivity": "Freunde-Aktivität",
   "friendsLoginHint": "Melde dich an, um zu sehen, was deine Freunde hören",
-  "addFriends": "Freunde hinzufügen"
+  "addFriends": "Freunde hinzufügen",
+  "mobileHome": "Start",
+  "mobileLibrary": "Bibliothek",
+  "mobileFriends": "Freunde",
+  "mobileCreate": "Erstellen"
 }
