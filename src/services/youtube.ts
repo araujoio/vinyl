@@ -40,7 +40,7 @@ function decodeHtmlEntities(input: string): string {
 
 function stripFeaturing(title: string): string {
   return title
-    .replace(/[([](?:feat|ft|with)\.?[^)\]]*[)\]]/gi, "")
+    .replace(/[([](?:feat|ft|with)\.?[^()[\]]*[)\]]/gi, "")
     .replace(/\s+/g, " ")
     .trim();
 }
