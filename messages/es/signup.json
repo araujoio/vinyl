@@ -1,0 +1,18 @@
+{
+  "title": "Regístrate gratis",
+  "emailLabel": "Dirección de correo electrónico",
+  "emailPlaceholder": "nombre@ejemplo.com",
+  "continueBtn": "Siguiente",
+  "orDivider": "o",
+  "googleBtn": "Iniciar sesión con Google",
+  "phoneBtn": "Iniciar sesión con número de teléfono",
+  "hasAccount": "¿Ya tienes una cuenta?",
+  "logIn": "Iniciar sesión",
+  "logInBtn": "Iniciar sesión en Vinyl",
+  "privacyPolicy": "Política de privacidad",
+  "termsOfService": "Condiciones de servicio",
+  "emailErrorRequired": "Ingresa tu dirección de correo electrónico.",
+  "emailErrorInvalid": "Este formato de correo no es válido. Ej: nombre@dominio.com",
+  "authNotConfigured": "El servicio de registro aún no está implementado en el backend.",
+  "close": "Cerrar"
+}

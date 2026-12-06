@@ -1,0 +1,32 @@
+{
+  "navigate": "Explorar",
+  "search": "Buscar",
+  "artist": "Artista",
+  "song": "Canción",
+  "follow": "Seguir",
+  "following": "Siguiendo",
+  "addToPlaylist": "Agregar a playlist",
+  "addedToLibrary": "Agregado a tu biblioteca",
+  "explicit": "Explícito",
+  "playItem": "Reproducir {name}",
+  "byOwner": "Por {owner}",
+  "featuring": "Con {name}",
+  "topResult": "Resultado principal",
+  "songs": "Canciones",
+  "artists": "Artistas",
+  "albums": "Álbumes",
+  "playlists": "Playlists",
+  "musicVideos": "Videos musicales",
+  "seeAll": "Ver todo",
+  "filters": {
+    "all": "Todo",
+    "songs": "Canciones",
+    "playlists": "Playlists",
+    "albums": "Álbumes",
+    "artists": "Artistas",
+    "profiles": "Perfiles",
+    "genres": "Géneros y estados de ánimo"
+  },
+  "noResultsTitle": "No se encontraron resultados para \"{query}\"",
+  "noResultsDescription": "Asegúrate de que las palabras estén bien escritas o utiliza menos palabras clave."
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Vinyl - Reproductor Web: música para todos",
+  "description": "Descubre y escucha tus álbumes, artistas y playlists favoritos en Vinyl.",
+  "errors": {
+    "not-found": {
+      "title": "Página no encontrada",
+      "description": "No pudimos encontrar la página que estás buscando.",
+      "button-action": "Inicio"
+    }
+  }
+}

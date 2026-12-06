@@ -1,0 +1,20 @@
+{
+  "yourLibrary": "Tu biblioteca",
+  "createPlaylist": "Crear playlist",
+  "searchPlaceholder": "Buscar en tu biblioteca",
+  "clearSearch": "Borrar búsqueda",
+  "recents": "Recientes",
+  "compactList": "Lista compacta",
+  "defaultList": "Lista predeterminada",
+  "likedSongs": "Canciones que te gustan",
+  "playlistZeroSongs": "Playlist • 0 canciones",
+  "playlist": "Playlist",
+  "notFoundTitle": "No se encontró \"{query}\"",
+  "notFoundDescription": "Prueba buscar de nuevo con otra ortografía o palabras clave.",
+  "createFirstPlaylistTitle": "Crea tu primera playlist",
+  "createFirstPlaylistDesc": "Es fácil, te ayudaremos.",
+  "createPlaylistBtn": "Crear playlist",
+  "friendsActivity": "Actividad de amigos",
+  "friendsLoginHint": "Inicia sesión para ver qué escuchan tus amigos",
+  "addFriends": "Agregar amigos"
+}
