@@ -1,23 +1,77 @@
 @import "tailwindcss";
+@import "overlayscrollbars/overlayscrollbars.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
+@custom-variant amoled (
+  &:where(.amoled, .amoled *, [data-theme*="amoled"], [data-theme*="amoled"] *)
+);
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #000000;
+  --primary: #ff4eb8;
+  color-scheme: light;
 }
 
 .dark {
-  --background: #2c2c2c;
+  --background: #121212;
   --foreground: #ededed;
+  --primary: #ff4eb8;
+  color-scheme: dark;
+}
+
+.amoled,
+[data-theme*="amoled"] {
+  --background: #000000;
+  --foreground: #ffffff;
+  color-scheme: dark;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --font-sans: var(--font-noto-sans), sans-serif;
+  --font-noto: var(--font-noto-sans), sans-serif;
 }
 
 body {
   background-color: var(--background);
   color: var(--foreground);
+  font-family: var(--font-noto-sans), sans-serif;
+}
+
+/* Hide scrollbars explicitly on horizontal carousels and filter strips */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* OverlayScrollbars custom theme */
+.os-scrollbar.os-theme-vinyl {
+  --os-size: 13px;
+  --os-padding-perpendicular: 2px;
+  --os-padding-axis: 4px;
+  --os-handle-min-size: 24px;
+  --os-handle-max-size: 48px;
+  --os-track-border-radius: 9999px;
+  --os-track-bg: transparent;
+  --os-track-bg-hover: transparent;
+  --os-track-bg-active: transparent;
+  --os-handle-border-radius: 9999px;
+  --os-handle-bg: #9e9e9e;
+  --os-handle-bg-hover: #757575;
+  --os-handle-bg-active: #525252;
+  --os-handle-interactive-area-offset: 4px;
+}
+
+:is(.dark, .amoled, [data-theme*="dark"], [data-theme*="amoled"]) .os-scrollbar.os-theme-vinyl {
+  --os-handle-bg: #9e9e9e;
+  --os-handle-bg-hover: #bdbdbd;
+  --os-handle-bg-active: #d4d4d4;
 }
