@@ -39,7 +39,7 @@ function decodeHtmlEntities(input: string): string {
 }
 
 function stripFeaturing(title: string): string {
-  return title.replace(/\s*[([](?:feat|ft|with)\.?.*?[)\]]/gi, "").trim();
+  return title.replace(/\s*[([](?:feat|ft|with)\.?[^)\]]*[)\]]/gi, "").trim();
 }
 
 function scoreCandidate(candidate: YouTubeVideoCandidate, title: string, artist: string): number {
@@ -247,15 +247,32 @@ export async function fetchTrackLyrics(title: string, artist: string): Promise<T
   return null;
 }
 
+const WIKI_BASE_URLS = {
+  pt: "https://pt.wikipedia.org",
+  en: "https://en.wikipedia.org",
+  es: "https://es.wikipedia.org",
+  fr: "https://fr.wikipedia.org",
+  de: "https://de.wikipedia.org",
+  it: "https://it.wikipedia.org",
+} as const;
+
+type WikiLang = keyof typeof WIKI_BASE_URLS;
+
+function isWikiLang(value: string): value is WikiLang {
+  return Object.hasOwn(WIKI_BASE_URLS, value);
+}
+
 async function fetchWikipediaBio(artistName: string, locale: string): Promise<string | undefined> {
-  const languages = [locale, "en"].filter((v, idx, arr) => arr.indexOf(v) === idx);
+  const safeLocale: WikiLang = isWikiLang(locale) ? locale : "en";
+  const languages: WikiLang[] = safeLocale === "en" ? ["en"] : [safeLocale, "en"];
   const headers = {
     "User-Agent": "VinylWebPlayer/1.0 (https://vinyl.app; contact@vinyl.app)",
   };
 
   for (const lang of languages) {
+    const baseUrl = WIKI_BASE_URLS[lang];
     try {
-      const searchUrl = `https://${lang}.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(
+      const searchUrl = `${baseUrl}/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(
         artistName
       )}&format=json&utf8=1&srlimit=1`;
       const searchRes = await fetch(searchUrl, {
@@ -268,7 +285,7 @@ async function fetchWikipediaBio(artistName: string, locale: string): Promise<st
       if (!pageTitle) continue;
 
       const summaryRes = await fetch(
-        `https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(pageTitle)}`,
+        `${baseUrl}/api/rest_v1/page/summary/${encodeURIComponent(pageTitle)}`,
         { headers, signal: AbortSignal.timeout(2500) }
       );
       if (!summaryRes.ok) continue;
