@@ -1,0 +1,18 @@
+{
+  "title": "Inscreva-se grátis",
+  "emailLabel": "Endereço de e-mail",
+  "emailPlaceholder": "nome@exemplo.com",
+  "continueBtn": "Avançar",
+  "orDivider": "ou",
+  "googleBtn": "Entrar com o Google",
+  "phoneBtn": "Entrar com número de telefone",
+  "hasAccount": "Já tem uma conta?",
+  "logIn": "Entrar",
+  "logInBtn": "Entrar no Vinyl",
+  "privacyPolicy": "Política de Privacidade",
+  "termsOfService": "Termos de Serviço",
+  "emailErrorRequired": "Insira seu endereço de e-mail.",
+  "emailErrorInvalid": "Este formato de e-mail parece inválido. Ex: nome@dominio.com",
+  "authNotConfigured": "O serviço de cadastro ainda não foi implementado no backend.",
+  "close": "Fechar"
+}
