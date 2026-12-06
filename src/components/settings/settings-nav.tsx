@@ -22,12 +22,12 @@ export function SettingsNav() {
   const pathname = usePathname();
 
   return (
-    <aside className="w-60 sm:w-64 shrink-0 overflow-y-auto px-3 pt-5 pb-10 select-none">
-      <h2 className="px-3.5 pb-3 text-[19px] font-semibold tracking-tight text-foreground">
+    <aside className="w-full shrink-0 border-b border-black/8 px-3 pt-3 pb-2 select-none md:w-60 md:overflow-y-auto md:border-b-0 md:pt-5 md:pb-10 lg:w-64 dark:border-white/8">
+      <h2 className="hidden px-3.5 pb-3 text-[19px] font-semibold tracking-tight text-foreground md:block">
         {t("title")}
       </h2>
 
-      <nav className="space-y-0.5">
+      <nav className="flex gap-1.5 overflow-x-auto pb-1 md:block md:space-y-0.5 md:overflow-visible md:pb-0">
         {navItems.map((item) => {
           const isActive =
             pathname === item.href ||
@@ -37,7 +37,7 @@ export function SettingsNav() {
             <Link
               key={item.href}
               href={item.href}
-              className={`flex w-full cursor-pointer items-center rounded-lg px-3.5 py-2.5 text-left text-[14px] transition-colors ${
+              className={`flex shrink-0 cursor-pointer items-center rounded-lg px-3.5 py-2 text-left text-[13.5px] transition-colors md:w-full md:py-2.5 md:text-[14px] ${
                 isActive
                   ? "bg-neutral-200/90 font-medium text-neutral-950 dark:bg-[#272727] dark:text-[#f1f1f1]"
                   : "font-normal text-neutral-700 hover:bg-neutral-100 dark:text-[#f1f1f1] dark:hover:bg-[#1f1f1f]"
