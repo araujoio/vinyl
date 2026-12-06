@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { ContentFooter } from "@/components/layout/content-footer";
 import { Header } from "@/components/layout/header";
+import { MobileBottomNav } from "@/components/layout/mobile-bottom-nav";
 import { NowPlayingPanel } from "@/components/layout/now-playing-panel";
 import { Sidebar } from "@/components/layout/sidebar";
 import { WebPlayer } from "@/components/layout/web-player";
@@ -8,7 +9,7 @@ import { OverlayScrollArea } from "@/components/ui/overlay-scroll-area";
 
 export default function PublicLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="grid h-screen w-screen grid-cols-1 grid-rows-[auto_1fr_auto] overflow-hidden md:grid-cols-[auto_1fr_auto]">
+    <div className="grid h-dvh w-screen grid-cols-1 grid-rows-[auto_1fr_auto_auto] overflow-hidden lg:h-screen lg:grid-cols-[auto_1fr_auto] lg:grid-rows-[auto_1fr_auto]">
       <Header />
       <Sidebar />
       <OverlayScrollArea
@@ -22,6 +23,7 @@ export default function PublicLayout({ children }: { children: ReactNode }) {
       </OverlayScrollArea>
       <NowPlayingPanel />
       <WebPlayer />
+      <MobileBottomNav />
     </div>
   );
 }
