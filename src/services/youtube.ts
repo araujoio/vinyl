@@ -39,7 +39,10 @@ function decodeHtmlEntities(input: string): string {
 }
 
 function stripFeaturing(title: string): string {
-  return title.replace(/\s*[([](?:feat|ft|with)\.?[^)\]]*[)\]]/gi, "").trim();
+  return title
+    .replace(/[([](?:feat|ft|with)\.?[^)\]]*[)\]]/gi, "")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 function scoreCandidate(candidate: YouTubeVideoCandidate, title: string, artist: string): number {
