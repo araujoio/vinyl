@@ -17,10 +17,10 @@ export async function HeroMixesSection({
   const firstRowItems = items.slice(0, midpoint);
   const secondRowItems = items.slice(midpoint);
   const rowWidthClass =
-    "auto-cols-[calc((100%-2*0.875rem)/3.15)] max-lg:auto-cols-[calc((100%-0.875rem)/2.2)] max-sm:auto-cols-[78vw]";
+    "auto-cols-[calc((100%-2*0.875rem)/3.15)] max-lg:auto-cols-[calc((100%-0.875rem)/2.2)] max-sm:auto-cols-[64vw]";
 
   return (
-    <section className="space-y-8">
+    <section className="space-y-6 md:space-y-8">
       <div>
         {titleKey && (
           <div className="mb-3 flex items-center">
