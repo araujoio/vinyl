@@ -4,7 +4,7 @@ import { SettingsNav } from "@/components/settings/settings-nav";
 
 export default function SettingsLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="flex h-screen w-screen flex-col overflow-hidden bg-background text-foreground">
+    <div className="flex h-dvh w-screen flex-col overflow-hidden bg-background text-foreground md:h-screen">
       <Header />
       <div className="relative flex flex-1 flex-col overflow-hidden font-sans md:flex-row">
         <SettingsNav />
