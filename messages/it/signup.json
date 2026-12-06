@@ -1,0 +1,18 @@
+{
+  "title": "Iscriviti gratis",
+  "emailLabel": "Indirizzo e-mail",
+  "emailPlaceholder": "nome@esempio.it",
+  "continueBtn": "Avanti",
+  "orDivider": "o",
+  "googleBtn": "Accedi con Google",
+  "phoneBtn": "Accedi con un numero di telefono",
+  "hasAccount": "Hai già un account?",
+  "logIn": "Accedi",
+  "logInBtn": "Accedi a Vinyl",
+  "privacyPolicy": "Norme sulla privacy",
+  "termsOfService": "Termini di servizio",
+  "emailErrorRequired": "Inserisci il tuo indirizzo email.",
+  "emailErrorInvalid": "Questo formato email non sembra valido. Es: nome@dominio.com",
+  "authNotConfigured": "Il servizio di registrazione non è ancora implementato nel backend.",
+  "close": "Chiudi"
+}
