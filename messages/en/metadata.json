@@ -1,0 +1,11 @@
+{
+  "title": "Vinyl - Web Player: Listen to music and more",
+  "description": "Discover and stream your favorite albums, artists, and playlists on Vinyl.",
+  "errors": {
+    "not-found": {
+      "title": "Page not found",
+      "description": "We couldn't find the page you were looking for.",
+      "button-action": "Home"
+    }
+  }
+}

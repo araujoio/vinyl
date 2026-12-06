@@ -1,0 +1,18 @@
+{
+  "title": "Sign up for free",
+  "emailLabel": "Email address",
+  "emailPlaceholder": "name@example.com",
+  "continueBtn": "Next",
+  "orDivider": "or",
+  "googleBtn": "Log in with Google",
+  "phoneBtn": "Log in with phone number",
+  "hasAccount": "Already have an account?",
+  "logIn": "Log in",
+  "logInBtn": "Log in to Vinyl",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfService": "Terms of Service",
+  "emailErrorRequired": "Please enter your email address.",
+  "emailErrorInvalid": "This email format seems invalid. Ex: name@domain.com",
+  "authNotConfigured": "Registration service is not yet implemented in the backend.",
+  "close": "Close"
+}

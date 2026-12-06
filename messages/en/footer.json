@@ -1,0 +1,26 @@
+{
+  "col1": {
+    "signUpNews": "Sign up for updates",
+    "explorePremium": "Explore Vinyl Premium",
+    "featuresGuide": "Features Guide",
+    "vinylForArtists": "Vinyl for Artists"
+  },
+  "help": {
+    "title": "Help",
+    "generalQuestions": "General Questions",
+    "audioQuality": "Audio Quality",
+    "devices": "Supported Devices",
+    "contactUs": "Contact Us"
+  },
+  "about": {
+    "title": "About Vinyl",
+    "purpose": "Purpose",
+    "sustainability": "Sustainability",
+    "aboutInc": "About Vinyl"
+  },
+  "region": "United States",
+  "privacyPolicy": "Privacy Policy",
+  "cookiePolicy": "Cookie Policy",
+  "termsOfUse": "Terms of Use",
+  "copyright": "© 2026 Vinyl. All rights reserved."
+}

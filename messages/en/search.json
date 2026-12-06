@@ -1,0 +1,32 @@
+{
+  "navigate": "Navigate",
+  "search": "Search",
+  "artist": "Artist",
+  "song": "Song",
+  "follow": "Follow",
+  "following": "Following",
+  "addToPlaylist": "Add to playlist",
+  "addedToLibrary": "Added to your library",
+  "explicit": "Explicit",
+  "playItem": "Play {name}",
+  "byOwner": "By {owner}",
+  "featuring": "Featuring {name}",
+  "topResult": "Top result",
+  "songs": "Songs",
+  "artists": "Artists",
+  "albums": "Albums",
+  "playlists": "Playlists",
+  "musicVideos": "Music videos",
+  "seeAll": "See all",
+  "filters": {
+    "all": "All",
+    "songs": "Songs",
+    "playlists": "Playlists",
+    "albums": "Albums",
+    "artists": "Artists",
+    "profiles": "Profiles",
+    "genres": "Genres & Moods"
+  },
+  "noResultsTitle": "No results found for \"{query}\"",
+  "noResultsDescription": "Please make sure your words are spelled correctly, or use fewer or different keywords."
+}
