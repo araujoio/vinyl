@@ -8,11 +8,14 @@ import { OverlayScrollArea } from "@/components/ui/overlay-scroll-area";
 
 export default function PublicLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="grid h-screen w-screen grid-cols-[auto_1fr_auto] grid-rows-[auto_1fr_auto] overflow-hidden">
+    <div className="grid h-screen w-screen grid-cols-1 grid-rows-[auto_1fr_auto] overflow-hidden md:grid-cols-[auto_1fr_auto]">
       <Header />
       <Sidebar />
-      <OverlayScrollArea element="main" className="min-h-0 min-w-0 overflow-y-auto px-8 py-7">
-        <div className="space-y-12">
+      <OverlayScrollArea
+        element="main"
+        className="min-h-0 min-w-0 overflow-y-auto px-4 py-5 sm:px-6 md:px-8 md:py-7"
+      >
+        <div className="space-y-8 md:space-y-12">
           {children}
           <ContentFooter />
         </div>
