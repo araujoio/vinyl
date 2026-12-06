@@ -61,16 +61,16 @@ export function WebPlayer() {
   const saved = isAuthenticated && currentTrack ? isTrackSaved(currentTrack.id) : false;
 
   return (
-    <footer className="relative z-40 col-span-1 flex h-18 items-center justify-between gap-3 border-t border-black/8 bg-neutral-200 px-3 text-foreground transition-colors duration-200 select-none sm:px-6 md:col-span-3 md:h-22 dark:border-white/8 dark:bg-black amoled:border-white/12 amoled:bg-[#121212]">
-      {/* Mobile thin top progress bar */}
+    <footer className="relative z-40 col-span-1 flex h-18 items-center justify-between gap-3 border-t border-black/8 bg-neutral-200 px-3 text-foreground transition-colors duration-200 select-none sm:px-6 lg:col-span-3 lg:h-22 lg:gap-4 lg:px-8 dark:border-white/8 dark:bg-black amoled:border-white/12 amoled:bg-[#121212]">
+      {/* Mobile/Tablet thin top progress bar */}
       {hasTrack && duration > 0 && (
-        <div className="pointer-events-none absolute top-0 right-0 left-0 h-0.5 bg-foreground/10 md:hidden">
+        <div className="pointer-events-none absolute top-0 right-0 left-0 h-0.5 bg-foreground/10 lg:hidden">
           <div style={{ width: `${progressPercent}%` }} className="h-full bg-[#FF4EB8]" />
         </div>
       )}
 
       {/* Left: Currently Playing Track Info */}
-      <div className="flex min-w-0 flex-1 items-center gap-3 md:w-[30%] md:min-w-45 md:flex-none md:gap-3.5">
+      <div className="flex min-w-0 flex-1 items-center gap-3 lg:min-w-45 lg:basis-0 lg:gap-3.5">
         {currentTrack && (
           <>
             <button
@@ -78,7 +78,7 @@ export function WebPlayer() {
               onClick={toggleSidebarPanel}
               title={t("nowPlayingView")}
               aria-label={t("nowPlayingView")}
-              className="group relative h-11 w-11 shrink-0 cursor-pointer overflow-hidden bg-neutral-300 shadow-sm md:h-14 md:w-14 dark:bg-neutral-800"
+              className="group relative h-11 w-11 shrink-0 cursor-pointer overflow-hidden bg-neutral-300 shadow-sm lg:h-14 lg:w-14 dark:bg-neutral-800"
             >
               {currentTrack.coverUrl && (
                 <Image
@@ -136,13 +136,13 @@ export function WebPlayer() {
       </div>
 
       {/* Center: Playback Controls & Seek Bar */}
-      <div className="flex shrink-0 flex-col items-center gap-2 md:w-[40%] md:max-w-180.5">
-        <div className="flex items-center gap-3.5 sm:gap-5 md:gap-6">
+      <div className="flex shrink-0 flex-col items-center gap-2 lg:w-[40%] lg:max-w-180.5">
+        <div className="flex items-center gap-3.5 sm:gap-5 lg:gap-6">
           <button
             type="button"
             disabled={!hasTrack}
             onClick={toggleShuffle}
-            className={`relative hidden cursor-pointer transition-colors disabled:cursor-default disabled:text-foreground/30 md:block ${
+            className={`relative hidden cursor-pointer transition-colors disabled:cursor-default disabled:text-foreground/30 lg:block ${
               isShuffle ? "text-[#FF4EB8]" : "text-foreground/65 hover:text-foreground"
             }`}
             aria-label={t("shuffle")}
@@ -212,7 +212,7 @@ export function WebPlayer() {
             type="button"
             disabled={!hasTrack}
             onClick={cycleRepeat}
-            className={`relative hidden cursor-pointer transition-colors disabled:cursor-default disabled:text-foreground/30 md:block ${
+            className={`relative hidden cursor-pointer transition-colors disabled:cursor-default disabled:text-foreground/30 lg:block ${
               repeatMode !== "off" ? "text-[#FF4EB8]" : "text-foreground/65 hover:text-foreground"
             }`}
             aria-label={t("repeat")}
@@ -232,7 +232,7 @@ export function WebPlayer() {
           </button>
         </div>
 
-        <div className="hidden w-full items-center gap-2 font-noto md:flex">
+        <div className="hidden w-full items-center gap-2 font-noto lg:flex">
           <span className="min-w-8 text-right text-[11px] font-normal text-foreground/55 tabular-nums">
             {hasTrack ? formatTime(currentTime) : "-:--"}
           </span>
@@ -272,7 +272,7 @@ export function WebPlayer() {
 
       {/* Right: Canvas Toggle, Lyrics, Volume, Miniplayer, Fullscreen */}
       <div
-        className={`flex items-center justify-end gap-3 text-foreground/65 sm:gap-3.5 md:w-[30%] md:min-w-45 md:flex-none ${
+        className={`flex items-center justify-end gap-3 text-foreground/65 sm:gap-3.5 lg:min-w-45 lg:flex-1 lg:basis-0 ${
           hasTrack ? "shrink-0" : "flex-1"
         }`}
       >
@@ -301,7 +301,7 @@ export function WebPlayer() {
           type="button"
           disabled={!hasTrack || !lyrics}
           onClick={scrollToLyrics}
-          className="hidden cursor-pointer transition-colors hover:text-foreground disabled:cursor-default disabled:text-foreground/30 md:block"
+          className="hidden cursor-pointer transition-colors hover:text-foreground disabled:cursor-default disabled:text-foreground/30 lg:block"
           aria-label={t("lyrics")}
           title={t("lyrics")}
         >
@@ -311,7 +311,7 @@ export function WebPlayer() {
         </button>
 
         {/* Volume */}
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden items-center gap-2 lg:flex">
           <button
             type="button"
             onClick={toggleMute}
