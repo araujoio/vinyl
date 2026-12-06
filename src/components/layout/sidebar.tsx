@@ -75,14 +75,14 @@ export function Sidebar() {
           type="button"
           aria-label={t("yourLibrary")}
           onClick={() => setIsMobileOpen(false)}
-          className="fixed inset-0 z-40 bg-black/60 backdrop-blur-[1px] md:hidden"
+          className="fixed inset-0 z-40 bg-black/60 backdrop-blur-[1px] lg:hidden"
         />
       )}
       <aside
         className={`h-full min-w-0 shrink-0 overflow-hidden transition-[width] duration-300 ease-in-out ${
           isMobileOpen
-            ? "fixed top-16 bottom-18 left-0 z-50 block w-72 border-r border-black/10 bg-background shadow-2xl sm:top-20 md:static md:z-auto md:border-r-0 md:shadow-none dark:border-white/10"
-            : "relative hidden md:block"
+            ? "fixed top-16 bottom-14 left-0 z-50 block w-72 border-r border-black/10 bg-background shadow-2xl sm:top-20 lg:static lg:z-auto lg:border-r-0 lg:shadow-none dark:border-white/10"
+            : "relative hidden lg:block"
         } ${isCollapsed && !isMobileOpen ? "w-20" : "w-68"}`}
       >
         <div
