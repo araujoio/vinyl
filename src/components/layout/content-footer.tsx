@@ -22,9 +22,9 @@ export async function ContentFooter() {
   const aboutLinks = [t("about.purpose"), t("about.sustainability"), t("about.aboutInc")];
 
   return (
-    <footer className="mt-16 border-t border-black/8 pt-10 pb-6 dark:border-white/8">
+    <footer className="mt-10 border-t border-black/8 pt-8 pb-6 md:mt-16 md:pt-10 dark:border-white/8">
       {/* Main Multi-Column Navigation */}
-      <div className="grid grid-cols-1 gap-10 pb-10 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_auto]">
+      <div className="grid grid-cols-2 gap-x-6 gap-y-8 pb-8 sm:grid-cols-2 md:gap-10 md:pb-10 lg:grid-cols-[1.2fr_1fr_1fr_auto]">
         {/* Column 1: Bold Direct Action Links */}
         <ul className="space-y-3 text-[13px] font-semibold text-foreground">
           {primaryLinks.map((item) => (
@@ -77,7 +77,7 @@ export async function ContentFooter() {
         </div>
 
         {/* Column 4: Country / Region Selector */}
-        <div className="flex items-start lg:justify-end">
+        <div className="flex items-start sm:justify-start lg:justify-end">
           <button
             type="button"
             className="inline-flex cursor-pointer items-center gap-1.5 text-[12.5px] font-medium text-neutral-500 transition-colors hover:text-foreground dark:text-neutral-400"
