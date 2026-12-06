@@ -200,8 +200,8 @@ export function SearchPopover() {
   };
 
   return (
-    <div ref={containerRef} className="relative">
-      <div className="flex h-11 w-110 items-center rounded-full bg-neutral-100 px-4 ring-foreground/70 transition-shadow focus-within:ring-2 dark:bg-[#242424]">
+    <div ref={containerRef} className="relative min-w-0 flex-1 max-w-110">
+      <div className="flex h-10 w-full items-center rounded-full bg-neutral-100 px-3 ring-foreground/70 transition-shadow focus-within:ring-2 sm:h-11 sm:px-4 md:w-110 dark:bg-[#242424]">
         <Search
           className="mr-3 h-4 w-4 shrink-0 text-neutral-500 dark:text-neutral-400"
           strokeWidth={2}
@@ -237,8 +237,8 @@ export function SearchPopover() {
       </div>
 
       {isDropdownVisible && (
-        <div className="absolute top-13 left-0 z-50 w-full overflow-hidden rounded-md border border-black/8 bg-white shadow-2xl dark:border-white/8 dark:bg-[#242424]">
-          <div className="flex items-center justify-between border-b border-black/6 px-4 pt-3 pb-2 text-[11.5px] text-neutral-500 dark:border-white/8 dark:text-neutral-400">
+        <div className="fixed inset-x-4 top-17 z-50 overflow-hidden rounded-md border border-black/8 bg-white shadow-2xl sm:absolute sm:inset-x-auto sm:top-13 sm:left-0 sm:w-full dark:border-white/8 dark:bg-[#242424]">
+          <div className="hidden items-center justify-between border-b border-black/6 px-4 pt-3 pb-2 text-[11.5px] text-neutral-500 sm:flex dark:border-white/8 dark:text-neutral-400">
             <div className="flex items-center gap-1.5">
               <kbd className="flex h-5 w-5 items-center justify-center rounded border border-neutral-300 dark:border-white/20">
                 <ArrowUp className="h-3 w-3" />
