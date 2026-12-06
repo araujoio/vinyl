@@ -1,0 +1,25 @@
+{
+  "topMixes": "Vos mix préférés",
+  "seeMore": "Voir plus ›",
+  "showAll": "Tout afficher ›",
+  "popularArtists": "Artistes populaires",
+  "artistRole": "Artiste",
+  "similarTo": "Dans le même style que {name}",
+  "madeForYou": "Sélection éditoriale Vinyl",
+  "basedOnRecent": "Titres tendances du catalogue",
+  "playlistVinyl": "Playlist • Vinyl",
+  "radioOf": "Radio {name}",
+  "mixOf": "Mix de {name}",
+  "featuredMixesSection": "Mix à la une",
+  "withArtistsAndMore": "Avec {artists} et d'autres",
+  "andWord": "et",
+  "scrollLeft": "Défiler vers la gauche",
+  "scrollRight": "Défiler vers la droite",
+  "playItem": "Écouter {name}",
+  "filters": {
+    "all": "Tout",
+    "pop": "Pop",
+    "rock": "Rock",
+    "electronic": "Électro"
+  }
+}

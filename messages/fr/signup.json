@@ -1,0 +1,18 @@
+{
+  "title": "Inscrivez-vous gratuitement",
+  "emailLabel": "Adresse e-mail",
+  "emailPlaceholder": "nom@exemple.fr",
+  "continueBtn": "Suivant",
+  "orDivider": "ou",
+  "googleBtn": "Se connecter avec Google",
+  "phoneBtn": "Se connecter avec un numéro de téléphone",
+  "hasAccount": "Vous avez déjà un compte ?",
+  "logIn": "Se connecter",
+  "logInBtn": "Se connecter à Vinyl",
+  "privacyPolicy": "Règles de confidentialité",
+  "termsOfService": "Conditions d'utilisation",
+  "emailErrorRequired": "Veuillez entrer votre adresse e-mail.",
+  "emailErrorInvalid": "Ce format d'e-mail semble invalide. Ex : nom@domaine.com",
+  "authNotConfigured": "Le service d'inscription n'est pas encore implémenté sur le backend.",
+  "close": "Fermer"
+}

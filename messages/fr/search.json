@@ -1,0 +1,32 @@
+{
+  "navigate": "Parcourir",
+  "search": "Rechercher",
+  "artist": "Artiste",
+  "song": "Titre",
+  "follow": "Suivre",
+  "following": "Abonné",
+  "addToPlaylist": "Ajouter à la playlist",
+  "addedToLibrary": "Ajouté à la bibliothèque",
+  "explicit": "Explicite",
+  "playItem": "Écouter {name}",
+  "byOwner": "Par {owner}",
+  "featuring": "Avec {name}",
+  "topResult": "Meilleur résultat",
+  "songs": "Titres",
+  "artists": "Artistes",
+  "albums": "Albums",
+  "playlists": "Playlists",
+  "musicVideos": "Clips vidéo",
+  "seeAll": "Tout afficher",
+  "filters": {
+    "all": "Tout",
+    "songs": "Titres",
+    "playlists": "Playlists",
+    "albums": "Albums",
+    "artists": "Artistes",
+    "profiles": "Profils",
+    "genres": "Genres et ambiances"
+  },
+  "noResultsTitle": "Aucun résultat trouvé pour « {query} »",
+  "noResultsDescription": "Veuillez vérifier l'orthographe de vos mots-clés ou essayer avec d'autres termes."
+}

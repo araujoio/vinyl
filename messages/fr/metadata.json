@@ -1,0 +1,11 @@
+{
+  "title": "Vinyl - Lecteur Web : de la musique pour tous",
+  "description": "Découvrez et écoutez vos albums, artistes et playlists préférés sur Vinyl.",
+  "errors": {
+    "not-found": {
+      "title": "Page introuvable",
+      "description": "Nous n'avons pas trouvé la page que vous recherchez.",
+      "button-action": "Accueil"
+    }
+  }
+}
