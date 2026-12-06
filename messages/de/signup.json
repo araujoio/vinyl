@@ -1,0 +1,18 @@
+{
+  "title": "Kostenlos registrieren",
+  "emailLabel": "E-Mail-Adresse",
+  "emailPlaceholder": "name@beispiel.de",
+  "continueBtn": "Weiter",
+  "orDivider": "oder",
+  "googleBtn": "Mit Google anmelden",
+  "phoneBtn": "Mit Telefonnummer anmelden",
+  "hasAccount": "Hast du bereits ein Konto?",
+  "logIn": "Anmelden",
+  "logInBtn": "Bei Vinyl anmelden",
+  "privacyPolicy": "Datenschutzerklärung",
+  "termsOfService": "Nutzungsbedingungen",
+  "emailErrorRequired": "Bitte gib deine E-Mail-Adresse ein.",
+  "emailErrorInvalid": "Dieses E-Mail-Format scheint ungültig zu sein. Bsp: name@domain.com",
+  "authNotConfigured": "Der Registrierungsdienst ist im Backend noch nicht implementiert.",
+  "close": "Schließen"
+}

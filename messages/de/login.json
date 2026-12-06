@@ -1,0 +1,19 @@
+{
+  "welcomeBack": "Finde deinen Sound",
+  "emailLabel": "E-Mail oder Benutzername",
+  "emailPlaceholder": "E-Mail oder Benutzername",
+  "continueBtn": "Weiter",
+  "orDivider": "oder",
+  "googleBtn": "Mit Google anmelden",
+  "phoneBtn": "Mit Telefonnummer anmelden",
+  "noAccount": "Du hast noch kein Konto?",
+  "signUp": "Registrieren",
+  "signUpBtn": "Ein Vinyl-Konto erstellen",
+  "recaptchaNotice": "Diese Website ist durch reCAPTCHA geschützt und es gelten die Google-Datenschutzerklärung sowie die Nutzungsbedingungen.",
+  "privacyPolicy": "Datenschutzerklärung",
+  "termsOfService": "Nutzungsbedingungen",
+  "emailErrorRequired": "Bitte gib deine E-Mail-Adresse oder deinen Benutzernamen ein.",
+  "emailErrorInvalid": "Bitte gib eine gültige E-Mail-Adresse oder einen Benutzernamen mit mindestens 3 Zeichen ein.",
+  "authNotConfigured": "Der Authentifizierungsdienst ist im Backend noch nicht implementiert.",
+  "close": "Schließen"
+}

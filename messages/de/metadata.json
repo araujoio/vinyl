@@ -1,0 +1,11 @@
+{
+  "title": "Vinyl - Webplayer: Musik für alle",
+  "description": "Entdecke und streame deine Lieblingsalben, Künstler und Playlists auf Vinyl.",
+  "errors": {
+    "not-found": {
+      "title": "Seite nicht gefunden",
+      "description": "Wir konnten die gesuchte Seite leider nicht finden.",
+      "button-action": "Startseite"
+    }
+  }
+}
